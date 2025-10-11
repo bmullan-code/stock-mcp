@@ -40,16 +40,12 @@ gcloud run deploy stock-mcp --region=us-central1 --no-allow-unauthenticated --im
 
 Get the server url
 ```
-gcloud run services describe stock-mcp --format='value(status.url)' --region=us-central1
-
 export url=$(gcloud run services describe stock-mcp --format="value(status.url)" --region=us-central1)
 ```
 
 Get an identity token to authenticate with
 
 ```
-gcloud auth print-identity-token
-
 export token=$(gcloud auth print-identity-token)
 
 ```
