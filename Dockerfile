@@ -1,8 +1,3 @@
-# build
-# gcloud builds submit --region=us-central1 --tag us-central1-docker.pkg.dev/mullan-gmail-com/cloud-run-source-deploy/calc-mcp
-
-# deploy 
-# gcloud run deploy calc-mcp --region=us-central1 --no-allow-unauthenticated --image us-central1-docker.pkg.dev/mullan-gmail-com/cloud-run-source-deploy/calc-mcp
 
 # Use a slim-bookworm-based Docker image for Python 3.12
 FROM python:3.12-slim-bookworm
