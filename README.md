@@ -102,3 +102,6 @@ And browse to http://localhost:8000
 
 In the agent chat ask some stock related questions; you should see the tool calls to our mcp server. You can examine the input and output. 
 
+
+![screenshot of agent dialog](https://raw.githubusercontent.com/bmullan-code/stock-mcp/refs/heads/main/agent/stock-mcp-screenshot.png)
+
