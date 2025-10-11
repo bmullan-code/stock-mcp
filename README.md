@@ -1,2 +1,54 @@
 # stock-mcp
 MCP server example with deployment on cloud run
+
+
+### Build & Deploy
+
+In the GCP console go to Artifact Registry and locate or create an artifact (docker) repository. Copy the path to the repository. Will look something like this
+
+```
+{region}/{project-id}/{repo-name}
+eg. 
+us-central1-docker.pkg.dev/mullan-gmail-com/cloud-run-source-deploy
+```
+
+Use the following commands to build the container and deploy to cloud run
+
+```
+# replace with your repo
+export repo=us-central1-docker.pkg.dev/mullan-gmail-com/cloud-run-source-deploy
+export image=$repo/stock-mcp
+
+# build
+gcloud builds submit --region=us-central1 --tag $image
+
+# deploy 
+gcloud run deploy stock-mcp --region=us-central1 --no-allow-unauthenticated --image $image 
+
+```
+
+### Client
+
+Get the server url
+```
+gcloud run services describe stock-mcp --format='value(status.url)' --region=us-central1
+
+export url=$(gcloud run services describe stock-mcp --format="value(status.url)" --region=us-central1)
+```
+
+Get an identity token to authenticate with
+
+```
+gcloud auth print-identity-token
+
+export token=$(gcloud auth print-identity-token)
+
+```
+
+Run the client
+```
+uv run client.py
+
+
+
+
