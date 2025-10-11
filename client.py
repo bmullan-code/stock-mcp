@@ -2,14 +2,13 @@ import asyncio
 from fastmcp import Client, FastMCP
 import os
 
-
-
 token = os.getenv("token")
 url = f"{os.getenv("url")}/mcp"
 
-# print(token,url)
+# print(f"'{token}'")
+# print(f"'{url}'")
 
-client = Client(url,auth=token)
+client = Client(url) if token == '' else Client(url,auth=token)
 
 async def main():
     async with client:

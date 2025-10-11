@@ -67,5 +67,16 @@ CallToolResult(content=[TextContent(type='text', text='237.49', annotations=None
 ```
 
 
+#### Authenticate using proxy
 
+As an alternative to using an identity token you can run the cloud run proxy and connect to it without a token. 
+
+```
+gcloud run services proxy stock-mcp --port=8080 --region=us-central1
+
+export url=http://localhost:8080
+export token=
+
+uv run client.py
+```
 
