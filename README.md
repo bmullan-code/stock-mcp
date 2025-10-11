@@ -1,5 +1,7 @@
 # stock-mcp
-MCP server example with deployment on cloud run
+MCP server example with deployment on cloud run.
+
+Server get_stock_price from Bo Yangs '2 Min Adk' [article](https://medium.com/google-cloud/2-minute-adk-speed-up-your-agent-with-parallel-tools-56450c3edb64)
 
 
 ### Setup
