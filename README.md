@@ -8,7 +8,9 @@ Install the gcloud cli
 https://cloud.google.com/sdk/docs/install
 
 
+
 ```
+# setup python environment
 python -m venv .venv
 pip install uv
 pip install -r requirements.txt
