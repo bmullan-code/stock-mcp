@@ -46,13 +46,15 @@ gcloud run deploy stock-mcp --region=us-central1 --no-allow-unauthenticated --im
 
 ### Client
 
+Test the server using the client.py client. 
+
+
 Get the server url
 ```
 export url=$(gcloud run services describe stock-mcp --format="value(status.url)" --region=us-central1)
 ```
 
 Get an identity token to authenticate with
-
 ```
 export token=$(gcloud auth print-identity-token)
 
@@ -81,4 +83,22 @@ export token=
 
 uv run client.py
 ```
+
+### Agent
+
+The agent directory contains an agent example to test our mcp server. 
+
+#### Setup
+Edit the agent/.env-template file and set your GCP project id and copy to agent/.env
+```
+cp agent/.env-template agent/.env
+```
+
+Run the adk web user interface
+```
+adk web
+```
+And browse to http://localhost:8000
+
+In the agent chat ask some stock related questions; you should see the tool calls to our mcp server. You can examine the input and output. 
 
