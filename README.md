@@ -2,6 +2,15 @@
 MCP server example with deployment on cloud run
 
 
+### Setup
+
+```
+python -m venv .venv
+pip install uv
+pip install -r requirements.txt
+
+```
+
 ### Build & Deploy
 
 In the GCP console go to Artifact Registry and locate or create an artifact (docker) repository. Copy the path to the repository. Will look something like this
@@ -48,6 +57,12 @@ export token=$(gcloud auth print-identity-token)
 Run the client
 ```
 uv run client.py
+```
+
+Output ...
+```
+CallToolResult(content=[TextContent(type='text', text='237.49', annotations=None, meta=None)], structured_content={'result': 237.49}, data=237.49, is_error=False)
+```
 
 
 
