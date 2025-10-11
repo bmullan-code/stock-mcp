@@ -4,6 +4,10 @@ MCP server example with deployment on cloud run
 
 ### Setup
 
+Install the gcloud cli
+https://cloud.google.com/sdk/docs/install
+
+
 ```
 python -m venv .venv
 pip install uv
