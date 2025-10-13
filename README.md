@@ -1,14 +1,16 @@
 # stock-mcp
-MCP server example with deployment on cloud run.
+Simple MCP server example with deployment instructions for GCP Cloud Run.
 
-Server get_stock_price from Bo Yangs '2 Min Adk' [article](https://medium.com/google-cloud/2-minute-adk-speed-up-your-agent-with-parallel-tools-56450c3edb64)
-
+Server get_stock_price function from Bo Yangs '2 Min Adk' [article](https://medium.com/google-cloud/2-minute-adk-speed-up-your-agent-with-parallel-tools-56450c3edb64)
 
 ### Setup
 
 Install the gcloud cli
 https://cloud.google.com/sdk/docs/install
-
+and authenticate with 
+```
+gcloud auth application-default login
+```
 
 
 ```
