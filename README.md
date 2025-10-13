@@ -11,8 +11,7 @@ and authenticate with
 ```
 gcloud auth application-default login
 ```
-
-
+Setup python environment
 ```
 # setup python environment
 python -m venv .venv
