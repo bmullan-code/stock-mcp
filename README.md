@@ -1,4 +1,4 @@
-# stock-mcp
+# Stock-mcp
 Simple MCP server example with deployment instructions for GCP Cloud Run.
 
 Server get_stock_price function from Bo Yangs '2 Min Adk' [article](https://medium.com/google-cloud/2-minute-adk-speed-up-your-agent-with-parallel-tools-56450c3edb64)
