@@ -1,3 +1,9 @@
+"""
+This module defines a FastMCP server with a tool to fetch stock prices.
+
+The server provides a single tool, `get_stock_price`, which retrieves the current
+stock price for a given symbol using the Yahoo Finance API.
+"""
 # server.py
 from typing import Optional
 from fastmcp import FastMCP
@@ -8,7 +14,15 @@ import json
 import requests
 
 def create_app():
-    
+    """
+    Creates and configures the FastMCP application.
+
+    This function initializes the FastMCP instance and registers the
+    `get_stock_price` tool.
+
+    Returns:
+        The configured FastMCP application.
+    """
     mcp = FastMCP("stock-mcp")
 
     @mcp.tool
