@@ -1,6 +1,7 @@
 fastmcp
-requests
+httpx
 python-dotenv
 google-adk
+uvicorn
 
 
