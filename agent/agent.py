@@ -33,7 +33,7 @@ def get_tools():
     return tools
 
 root_agent = Agent(
-    model="gemini-2.0-flash",
+    model="gemini-3-flash-preview",
     name="assistant",
     instruction="""
         Help users with questions about stock prices. Add additional investment advice depending on the stock symbol requested.
